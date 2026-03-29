@@ -1,0 +1,48 @@
+# daylog configuration
+# Copy to ~/.daylog/config.yaml and customize
+# Arrays replace defaults (not merge). Only include what you want to change.
+
+categories:
+  productive:
+    apps:
+      # Add your own productive apps here
+      - VS Code
+      - Cursor
+      - Terminal
+      - Notion
+      # Example: add design tools
+      - Sketch
+      - Adobe Photoshop
+    urls:
+      - github.com
+      - claude.ai
+      # Example: add your company's internal tools
+      # - internal.mycompany.com
+
+  # Example: reclassify YouTube as productive (for tutorials)
+  # distraction:
+  #   urls:
+  #     - netflix.com
+  #     - twitter.com
+  #     # YouTube removed from distraction
+
+settings:
+  poll_interval: 2          # How often to check (seconds). Lower = more detail, more CPU
+  idle_threshold: 120       # Seconds before marking idle (2 min default)
+  summary_interval: 1800    # Timeline block size (30 min default)
+  log_directory: ~/Desktop/daylog/  # Where reports go
+  track_urls: true          # Set false if you don't want URL tracking
+  track_system_context: false  # Set true to log WiFi, battery, display count
+  deep_work_threshold: 2700   # Seconds (45 min) for deep work detection
+
+  # Apps to completely ignore (system processes)
+  ignore_apps:
+    - loginwindow
+    - ScreenSaverEngine
+    - SystemUIServer
+    - Dock
+    - Finder
+    - Window Server
+    - Control Center
+    - Notification Center
+    - UserNotificationCenter

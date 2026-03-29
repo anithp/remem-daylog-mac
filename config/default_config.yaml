@@ -1,0 +1,112 @@
+categories:
+  productive:
+    apps:
+      - VS Code
+      - Visual Studio Code
+      - Cursor
+      - Terminal
+      - iTerm
+      - iTerm2
+      - Xcode
+      - IntelliJ IDEA
+      - PyCharm
+      - Sublime Text
+      - Notion
+      - Obsidian
+      - Bear
+      - Notes
+      - Google Docs
+      - Google Sheets
+      - Microsoft Word
+      - Microsoft Excel
+      - Figma
+      - Linear
+      - Jira
+      - Asana
+      - GitHub Desktop
+      - Postman
+      - TablePlus
+      - DataGrip
+      - Docker Desktop
+      - Warp
+      - Alacritty
+    urls:
+      - github.com
+      - gitlab.com
+      - stackoverflow.com
+      - docs.google.com
+      - notion.so
+      - figma.com
+      - linear.app
+      - vercel.com
+      - cloud.google.com
+      - console.aws.amazon.com
+      - claude.ai
+      - chatgpt.com
+      - perplexity.ai
+    window_title_keywords:
+      - "Pull Request"
+      - "Issue #"
+      - "merge"
+
+  communication:
+    apps:
+      - Slack
+      - Discord
+      - Messages
+      - Mail
+      - Spark
+      - Superhuman
+      - Zoom
+      - Google Meet
+      - Microsoft Teams
+      - Telegram
+      - WhatsApp
+      - FaceTime
+      - Webex
+    urls:
+      - mail.google.com
+      - outlook.live.com
+      - slack.com
+
+  distraction:
+    apps:
+      - Music
+      - Spotify
+      - Apple Music
+      - TV
+      - News
+    urls:
+      - youtube.com
+      - netflix.com
+      - twitter.com
+      - x.com
+      - instagram.com
+      - facebook.com
+      - reddit.com
+      - tiktok.com
+      - twitch.tv
+      - hulu.com
+      - disneyplus.com
+      - primevideo.com
+      - threads.net
+      - bsky.app
+
+settings:
+  poll_interval: 2
+  idle_threshold: 120
+  summary_interval: 1800
+  log_directory: ~/Desktop/daylog/
+  ignore_apps:
+    - loginwindow
+    - ScreenSaverEngine
+    - SystemUIServer
+    - Dock
+    - Finder
+    - Window Server
+    - Control Center
+    - Notification Center
+    - UserNotificationCenter
+  track_urls: true
+  track_system_context: false
+  deep_work_threshold: 2700
